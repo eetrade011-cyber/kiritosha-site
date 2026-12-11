@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KIRITOSHA — Personal Edition</title>
+  <meta name="description" content="Личная страница KIRITOSHA: биография, путь, увлечения и контакты.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ЭКРАН ЗАГРУЗКИ -->
+  <div class="boot" id="boot">
+    <div class="boot-inner">
+
+      <!-- Вместо четырех div теперь одна картинка -->
+      <img src="img/logo.png" alt="Windows Logo" class="boot-logo-img">
+
+      <p class="boot-brand">Kiritosha<span class="boot-tm">™</span></p>
+      <h1 class="boot-nick">KIRITOSHA</h1>
+      <p class="boot-edition">Personal Edition</p>
+
+      <div class="boot-bar-container" id="bootBar">
+        <!-- 10 зеленых блоков для анимации загрузки -->
+        <div class="boot-block"></div>
+        <div class="boot-block"></div>
+        <div class="boot-block"></div>
+        <div class="boot-block"></div>
+        <div class="boot-block"></div>
+        <div class="boot-block"></div>
+        <div class="boot-block"></div>
+        <div class="boot-block"></div>
+        <div class="boot-block"></div>
+        <div class="boot-block"></div>
+      </div>
+      <p class="boot-status" id="bootStatus">Запуск системы…</p>
+
+      <nav class="boot-socials" id="bootSocials" aria-label="Социальные сети">
+        <a href="https://t.me/k1ritosha" target="_blank" rel="noopener">Telegram · @k1ritosha</a>
+        <span class="boot-dot" aria-hidden="true">•</span>
+        <span>Discord · kiritozh4</span>
+      </nav>
+
+      <button class="boot-skip" id="bootSkip" type="button">Пропустить →</button>
+    </div>
+
+    <p class="boot-footer">© 2026 KIRITOSHA · все права защищены</p>
+  </div>
+
+  <!-- РАБОЧИЙ СТОЛ -->
+  <main class="desktop" id="desktop">
+
+    <ul class="icons" id="icons">
+      <li>
+        <button class="icon" type="button" data-open="about">
+          <span class="icon-glyph g-blue" aria-hidden="true">i</span>
+          <span class="icon-label">Обо мне/BIO</span>
+        </button>
+      </li>
+      <li>
+        <button class="icon" type="button" data-open="path">
+          <span class="icon-glyph g-green" aria-hidden="true">↗</span>
+          <span class="icon-label">Важные события/Miletones</span>
+        </button>
+      </li>
+      <li>
+        <button class="icon" type="button" data-open="life">
+          <span class="icon-glyph g-orange" aria-hidden="true">★</span>
+          <span class="icon-label">Мои увлечения/Interests</span>
+        </button>
+      </li>
+      <li>
+        <button class="icon" type="button" data-open="contact">
+          <span class="icon-glyph g-violet" aria-hidden="true">@</span>
+          <span class="icon-label">My socials</span>
+        </button>
+      </li>
+      <li>
+        <button class="icon" type="button" data-open="readme">
+          <span class="icon-glyph g-paper" aria-hidden="true">≡</span>
+          <span class="icon-label">readme.txt</span>
+        </button>
+      </li>
+    </ul>
+
+    <!-- ОКНА -->
+   <section class="window" id="about" hidden aria-labelledby="about-title">
+      <header class="window-bar" data-drag>
+        <span class="window-icon g-blue" aria-hidden="true">i</span>
+        <h2 class="window-title" id="about-title">Обо мне/BIO</h2>
+        <div class="window-buttons">
+          <button class="wbtn" type="button" data-min aria-label="Свернуть">–</button>
+          <button class="wbtn" type="button" data-max aria-label="Развернуть">□</button>
+          <button class="wbtn wbtn-close" type="button" data-close aria-label="Закрыть">×</button>
+        </div>
+      </header>
+      <div class="window-body">
+        
+        <!-- РУССКАЯ ВЕРСИЯ -->
+        <p class="lead">Привет! Я KIRITOSHA. Мне 17 лет, живу в России.</p>
+        <p>Официально — студент 1-го курса IT-направления (2026 год). Неофициально — фанат домашнего уюта и долгих посиделок за монитором.</p>
+        <p>Сейчас я погружен в изучение C# и стараюсь применять знания на практике. Активно стараюсь развиваться в этом направлении.</p>
+
+        <!-- РАЗДЕЛИТЕЛЬ -->
+        <hr style="border: none; border-top: 1px dashed #000000; margin: 25px 0;">
+
+        <!-- АНГЛИЙСКАЯ ВЕРСИЯ -->
+        <p class="lead">Hi! I’m KIRITOSHA. I’m 17 years old and based in Russia.</p>
+        <p>Officially, I’m a first-year IT student (class of 2026). Unofficially, I’m a homebody who loves spending time in front of a monitor.</p>
+        <p>Right now, I’m diving into C# and trying to apply my skills in real projects. I’m actively working on my growth in this field.</p>
+
+      </div>
+    </section>
+
+    <section class="window" id="path" hidden aria-labelledby="path-title">
+      <header class="window-bar" data-drag>
+        <span class="window-icon g-green" aria-hidden="true">↗</span>
+        <h2 class="window-title" id="path-title">Важные события / Milestones</h2>
+        <div class="window-buttons">
+          <button class="wbtn" type="button" data-min aria-label="Свернуть">–</button>
+          <button class="wbtn" type="button" data-max aria-label="Развернуть">□</button>
+          <button class="wbtn wbtn-close" type="button" data-close aria-label="Закрыть">×</button>
+        </div>
+      </header>
+      <div class="window-body">
+        
+        <!-- РУССКАЯ ВЕРСИЯ -->
+        <ol class="timeline">
+          <li><span class="year">2019</span><span class="event">Увлечение «железом»: начал разбирать и собирать компьютеры.</span></li>
+          <li><span class="year">2020</span><span class="event">Время пандемии стало началом пути в IT: первое знакомство с кодом.</span></li>
+          <li><span class="year">2024</span><span class="event">Первый серьезный результат: заработал свои первые деньги на новый компьютер.</span></li>
+          <li><span class="year">Сейчас</span><span class="event">Глубокое погружение в C# и разработка собственных проектов.</span></li>
+        </ol>
+
+        <!-- РАЗДЕЛИТЕЛЬ -->
+        <hr style="border: none; border-top: 1px dashed #000000; margin: 25px 0;">
+
+        <!-- АНГЛИЙСКАЯ ВЕРСИЯ -->
+        <ol class="timeline">
+          <li><span class="year">2019</span><span class="event">Hardware interest: started disassembling and building PCs to understand how they work.</span></li>
+          <li><span class="year">2020</span><span class="event">Pandemic times marked the start of my IT journey: first encounter with programming languages.</span></li>
+          <li><span class="year">2024</span><span class="event">First major milestone: earned my first money to buy a new computer.</span></li>
+          <li><span class="year">Now</span><span class="event">Deep dive into C# and developing my own projects.</span></li>
+        </ol>
+
+      </div>
+    </section>
+
+    <section class="window" id="life" hidden aria-labelledby="life-title">
+      <header class="window-bar" data-drag>
+        <span class="window-icon g-orange" aria-hidden="true">★</span>
+        <h2 class="window-title" id="life-title">Мои увлечения / Interests</h2>
+        <div class="window-buttons">
+          <button class="wbtn" type="button" data-min aria-label="Свернуть">–</button>
+          <button class="wbtn" type="button" data-max aria-label="Развернуть">□</button>
+          <button class="wbtn wbtn-close" type="button" data-close aria-label="Закрыть">×</button>
+        </div>
+      </header>
+      <div class="window-body">
+        <div class="cards">
+          
+          <!-- РУССКАЯ ВЕРСИЯ -->
+          <article class="card"><h3>Программирование</h3><p>Мой главный инструмент сейчас. Изучаю C#, пишу код и стараюсь превращать идеи в работающие программы.</p></article>
+          <article class="card"><h3>Горнолыжный фристайл</h3><p>Люблю скорость и адреналин. Это мой способ оторваться от монитора и почувствовать настоящую свободу в горах.</p></article>
+          <article class="card"><h3>Компьютерные игры</h3><p>Иногда нужно просто расслабиться и погрузиться в другую вселенную. Для меня это лучший способ перезагрузки.</p></article>
+
+          <!-- РАЗДЕЛИТЕЛЬ -->
+          <hr style="border: none; border-top: 1px dashed #000000; margin: 25px 0;">
+
+          <!-- АНГЛИЙСКАЯ ВЕРСИЯ -->
+          <article class="card"><h3>Programming</h3><p>My main tool right now. Learning C#, writing code, and trying to turn ideas into working software.</p></article>
+          <article class="card"><h3>Freestyle Skiing</h3><p>I love speed and adrenaline. It’s my way to disconnect from the monitor and feel true freedom in the mountains.</p></article>
+          <article class="card"><h3>PC Gaming</h3><p>Sometimes you just need to relax and dive into another universe. For me, it’s the best way to recharge.</p></article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="window" id="contact" hidden aria-labelledby="contact-title">
+      <header class="window-bar" data-drag>
+        <span class="window-icon g-violet" aria-hidden="true">@</span>
+        <h2 class="window-title" id="contact-title">Соцсети / Socials</h2>
+        <div class="window-buttons">
+          <button class="wbtn" type="button" data-min aria-label="Свернуть">–</button>
+          <button class="wbtn" type="button" data-max aria-label="Развернуть">□</button>
+          <button class="wbtn wbtn-close" type="button" data-close aria-label="Закрыть">×</button>
+        </div>
+      </header>
+      <div class="window-body">
+        <p class="lead">Пиши, если хочешь познакомиться или что-то предложить.</p>
+        <p style="font-size: 0.9em; color: var(--text-soft); margin-bottom: 20px;">Feel free to write if you want to connect or offer something.</p>
+        
+        <ul class="contacts">
+          <li>
+            <span class="contact-name">Telegram</span>
+            <a class="contact-value" href="https://t.me/k1ritosha" target="_blank" rel="noopener">@k1ritosha</a>
+          </li>
+          <li>
+            <span class="contact-name">Discord</span>
+            <span class="contact-value">kiritozh4</span>
+            <button class="copy-btn" type="button" data-copy="kiritozh4">копировать / copy</button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="window" id="readme" hidden aria-labelledby="readme-title">
+      <header class="window-bar" data-drag>
+        <span class="window-icon g-paper" aria-hidden="true">≡</span>
+        <h2 class="window-title" id="readme-title">readme.txt — Блокнот</h2>
+        <div class="window-buttons">
+          <button class="wbtn" type="button" data-min aria-label="Свернуть">–</button>
+          <button class="wbtn" type="button" data-max aria-label="Развернуть">□</button>
+          <button class="wbtn wbtn-close" type="button" data-close aria-label="Закрыть">×</button>
+        </div>
+      </header>
+      <div class="window-body notepad">
+        
+        <!-- РУССКАЯ ВЕРСИЯ -->
+        <p>Здравствуй.</p>
+        <p>Ты открыл мою личную страницу. Тут рассказаны главные этапы моей жизни и увлечений.</p>
+        <p>Открывай иконки в любом порядке. Если захочешь написать — глянь вкладку "My socials".</p>
+        <p>— KIRITOSHA</p>
+
+        <!-- РАЗДЕЛИТЕЛЬ -->
+        <hr style="border: none; border-top: 1px dashed #000000; margin: 25px 0;">
+
+        <!-- АНГЛИЙСКАЯ ВЕРСИЯ -->
+        <p>Hello there.</p>
+        <p>You’ve opened my personal page. Here you’ll find the main milestones of my life and interests.</p>
+        <p>Open the icons in any order. If you want to get in touch, check out the "My socials" tab.</p>
+        <p>— KIRITOSHA</p>
+
+      </div>
+    </section>
+
+    <!-- ПАНЕЛЬ ЗАДАЧ -->
+    <footer class="taskbar">
+      <button class="start" id="startBtn" type="button" aria-expanded="false">
+        <span class="start-mark" aria-hidden="true"></span>Пуск
+      </button>
+      <div class="tasks" id="tasks"></div>
+      <div class="tray">
+        <span class="tray-item" aria-hidden="true">♪</span>
+        <time class="clock" id="clock">--:--</time>
+      </div>
+    </footer>
+
+    <!-- МЕНЮ ПУСК -->
+    <div class="start-menu" id="startMenu" hidden>
+      <div class="start-head">KIRITOSHA</div>
+      <ul class="start-list">
+        <li><button type="button" data-open="about">Обо мне</button></li>
+        <li><button type="button" data-open="path">Мой путь</button></li>
+        <li><button type="button" data-open="life">Чем я живу</button></li>
+        <li><button type="button" data-open="contact">Связаться</button></li>
+        <li><button type="button" data-open="readme">readme.txt</button></li>
+      </ul>
+      <div class="start-foot">
+        <a href="https://t.me/k1ritosha" target="_blank" rel="noopener">Telegram</a>
+        <button type="button" id="shutdownBtn">Завершение работы…</button>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="js/boot.js"></script>
+  <script src="js/desktop.js"></script>
+</body>
+</html>
