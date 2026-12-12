@@ -29,6 +29,17 @@
       boot.classList.add("is-done");
       desktop.classList.add("is-ready");
       localStorage.setItem("kiritosha_booted", "1");
+      
+      // --- ЗАПУСК МУЗЫКИ ---
+      const music = document.getElementById("bgMusic");
+      if (music) {
+        music.volume = 0.3; // Громкость 30%, чтобы не оглушить
+        music.play().catch(error => {
+          console.log("Автовоспроизведение заблокировано браузером:", error);
+        });
+      }
+      // ---------------------
+
       setTimeout(() => {
         if (boot.parentNode) boot.remove();
         document.dispatchEvent(new CustomEvent("desktop:ready"));
