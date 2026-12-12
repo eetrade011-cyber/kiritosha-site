@@ -642,3 +642,54 @@ box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.4);
     transition-duration: .01ms !important;
   }
 }
+/* ===== АДАПТИВНАЯ СЕТКА ИКОНОК ===== */
+
+/* Базовая сетка для всех экранов */
+.desktop-icons {
+  display: grid;
+  /* Автоматически заполняем строку иконками мин. шириной 90px */
+  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); 
+  gap: 20px; /* Отступы между иконками */
+  padding: 20px;
+  align-content: start; /* Иконки прижимаются к верху */
+}
+
+/* Сбрасываем старое абсолютное позиционирование у иконок */
+.icon {
+  position: relative !important; /* Теперь они живут внутри сетки */
+  top: auto !important;
+  left: auto !important;
+  margin: 0;
+}
+
+/* --- ПРАВИЛА ПОД РАЗНЫЕ ЭКРАНЫ --- */
+
+/* 1. Телефоны и вертикальные экраны (9:16) */
+@media (max-width: 600px) {
+  .desktop-icons {
+    grid-template-columns: repeat(3, 1fr); /* Ровно 3 колонки */
+    gap: 15px;
+    padding: 15px;
+  }
+  .icon-label {
+    font-size: 11px; /* Чуть меньше текст, чтобы не налазил */
+    word-break: break-word; /* Перенос длинных слов */
+  }
+}
+
+/* 2. Планшеты и обычные ноутбуки (16:9 / 16:10) */
+@media (min-width: 601px) and (max-width: 1200px) {
+  .desktop-icons {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 25px;
+  }
+}
+
+/* 3. Широкие и ультраширокие мониторы (21:9) */
+@media (min-width: 1201px) {
+  .desktop-icons {
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 30px;
+    padding: 30px;
+  }
+}
