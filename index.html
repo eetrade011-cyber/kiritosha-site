@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>KIRITOSHA — Personal Edition</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
   <meta name="description" content="Личная страница KIRITOSHA: биография, путь, увлечения и контакты.">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -80,6 +81,18 @@
           <span class="icon-glyph g-paper" aria-hidden="true">≡</span>
           <span class="icon-label">readme.txt</span>
         </button>
+      </li>
+      <li>
+      <button class="icon" type="button" data-open="thanks">
+        <span class="icon-glyph g-red" aria-hidden="true">❤</span>
+        <span class="icon-label">Thanks<br>Благодарности</span>
+      </button>
+      </li>
+      <li>
+        <button class="icon" type="button" id="musicToggle">
+        <span class="icon-glyph g-orange" aria-hidden="true">♫</span>
+        <span class="icon-label">Music<br>Музыка</span>
+      </button>
       </li>
     </ul>
 
@@ -234,6 +247,37 @@
       </div>
     </section>
 
+    <section class="window" id="thanks" hidden aria-labelledby="thanks-title">
+      <header class="window-bar" data-drag>
+        <span class="window-icon g-red" aria-hidden="true">❤</span>
+        <h2 class="window-title" id="thanks-title">Благодарности / Thanks</h2>
+        <div class="window-buttons">
+          <button class="wbtn" type="button" data-min aria-label="Свернуть">–</button>
+          <button class="wbtn" type="button" data-max aria-label="Развернуть">□</button>
+          <button class="wbtn wbtn-close" type="button" data-close aria-label="Закрыть">×</button>
+        </div>
+      </header>
+      <div class="window-body">
+        <p class="lead">Этот проект не был бы таким без поддержки близких.</p>
+        
+        <!-- РУССКАЯ ВЕРСИЯ -->
+        <ul class="thanks-list">
+          <li><strong>HarryWells:</strong> за внимательный взгляд, помощь в поиске багов и ценные советы по коду.</li>
+          <li><strong>Lina(моя любимая):</strong> за моральную поддержку, терпение и веру в меня, даже когда ничего не получается.</li>
+          <li><strong>Маме и брату:</strong> за возможность развиваться, учиться и создавать свои миры.</li>
+        </ul>
+
+        <hr style="border: none; border-top: 1px dashed #000000; margin: 25px 0;">
+
+        <!-- АНГЛИЙСКАЯ ВЕРСИЯ -->
+        <ul class="thanks-list">
+          <li><strong>HarryWells:</strong> for the keen eye, help with debugging, and valuable coding advice.</li>
+          <li><strong>Lina(my gf):</strong> for moral support, patience, and believing in me even when things don't work out.</li>
+          <li><strong>To my mom and brother:</strong> for the opportunity to grow, learn, and create my own worlds.</li>
+        </ul>
+      </div>
+    </section>
+
     <!-- ПАНЕЛЬ ЗАДАЧ -->
     <footer class="taskbar">
       <button class="start" id="startBtn" type="button" aria-expanded="false">
@@ -266,5 +310,10 @@
 
   <script src="js/boot.js"></script>
   <script src="js/desktop.js"></script>
+   <!-- Аудио-плеер (скрытый) -->
+  <audio id="bgMusic" loop>
+    <source src="music/track.mp3" type="audio/mpeg">
+  </audio>
+  <script src="js/music.js"></script> <!-- Добавили эту строку -->
 </body>
 </html>
